@@ -1,0 +1,7 @@
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\bin\Debug\semana_2 practica.exe.config
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\bin\Debug\semana_2 practica.exe
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\bin\Debug\semana_2 practica.pdb
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\obj\Debug\semana_2 practica.csproj.AssemblyReference.cache
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\obj\Debug\semana_2 practica.csproj.CoreCompileInputs.cache
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\obj\Debug\semana_2 practica.exe
+C:\Users\ANIVAL\Desktop\SEM_2 TAREA\semana_2 practica\semana_2 practica\obj\Debug\semana_2 practica.pdb
